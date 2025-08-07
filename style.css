@@ -1,0 +1,49 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+}
+
+.before {
+  width: 50%;
+  height: 100%;
+}
+
+.title {
+  text-align: center;
+}
+
+.after {
+  width: 50%;
+  min-height: 80%;
+  background-color: blanchedalmond;
+}
+
+.after p {
+  font-size: 60px;
+  font-family: sans-serif;
+  font-weight: bold;
+  color: brown;
+  text-align: center;
+}
+
+.after img {
+  width: 400px;
+  height: 400px;
+  margin-left: 180px;
+  margin-bottom: 10px;
+}
+
+.btn {
+  width: 400px;
+  font-size: 24px;
+  font-weight: 800;
+  color: rgb(208, 192, 192);
+  background-color: blue;
+  margin-left: 180px;
+  padding: 0.75rem;
+  border-radius: 10px;
+}
